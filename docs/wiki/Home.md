@@ -32,6 +32,11 @@ Welcome to the King Edward Hall Website Redesign documentation wiki. This knowle
 6. **[User Acceptance Testing (UAT) Plan](UAT-Test-Plan.md)**
    - End-user test suites (`UAT-NAV`, `UAT-ROOM`, `UAT-CALC`, `UAT-EVT`, `UAT-CHAR`, `UAT-A11Y`)
    - Persona checklists & committee sign-off sheet
+7. **[Calendar Integration Strategy (Phase 2)](Calendar-Integration-Strategy.md)**
+   - Comparison of free and paid calendar options (Google Calendar, Teamup, Calendly/Cal.com, Hallmaster/LemonBooking)
+   - 4-calendar Google setup covering both Room Availability and Public "What's On" events
+   - GDPR-safe GitHub Actions `.ics` sanitization into static `availability.json`
+   - Integration points with `BookingCalculator` and `EventHubs`
 
 ---
 
@@ -39,4 +44,5 @@ Welcome to the King Edward Hall Website Redesign documentation wiki. This knowle
 * **Live Web & Mobile Site**: [https://terrykell-byte.github.io/king-edward-hall-website/](https://terrykell-byte.github.io/king-edward-hall-website/)
 * **GitHub Repository**: [terrykell-byte/king-edward-hall-website](https://github.com/terrykell-byte/king-edward-hall-website)
 * **Domain Glossary**: [`GLOSSARY.md`](../../GLOSSARY.md)
+* **Architecture Decision Records (ADRs)**: [`docs/adr/0001-calendar-integration-strategy.md`](../adr/0001-calendar-integration-strategy.md)
 * **Design Specification**: [`.scratch/website-redesign/spec.md`](../../.scratch/website-redesign/spec.md)

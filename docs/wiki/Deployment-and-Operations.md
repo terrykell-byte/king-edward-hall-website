@@ -1,5 +1,28 @@
 # Deployment & Operations
 
+## 💻 Creating a Local Copy & Running Locally
+
+### Prerequisites
+- **Git**
+- **Node.js 20+** and **npm** (bundled with Node.js)
+
+### Clone, Install & Run
+```bash
+# 1. Clone the repository from GitHub
+git clone https://github.com/terrykell-byte/king-edward-hall-website.git
+cd king-edward-hall-website
+
+# 2. Install exact locked dependencies
+npm ci
+
+# 3. Start the Vite dev server (http://localhost:3000)
+npm run dev
+```
+
+> **Note on `env-setup.sh`**: Running `env-setup.sh` is **optional** — it only installs AI coding agent skills into `/home/antigravity/.agents/skills` and is **not** required to develop, test, build, or deploy the website.
+
+---
+
 ## GitHub Pages CI/CD Pipeline
 
 The repository uses GitHub Actions for continuous integration and automated deployment:

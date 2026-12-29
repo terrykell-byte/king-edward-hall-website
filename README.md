@@ -85,15 +85,19 @@ flowchart TD
 
 ## 💻 Local Development Setup
 
+### Prerequisites
+- **Git**
+- **Node.js 20+** and **npm**
+
 ```bash
 # Clone the repository
 git clone https://github.com/terrykell-byte/king-edward-hall-website.git
 cd king-edward-hall-website
 
-# Install dependencies
-npm install
+# Install locked dependencies (or `npm install`)
+npm ci
 
-# Start local development server
+# Start local development server (http://localhost:3000)
 npm run dev
 
 # Run Vitest test suite
@@ -106,6 +110,20 @@ npm run build
 npm run preview
 ```
 
+> **Note**: `env-setup.sh` is optional and only used to install AI coding agent skills — it is not required to run, test, or build the website.
+
+---
+
+## 📚 Documentation & Wiki
+
+All project documentation and wiki pages live inside this repository so they are automatically included when you clone it locally:
+
+- **[Knowledge Base & Wiki Index](docs/wiki/Home.md)** — Full developer, trustee, and operations documentation
+- **[Calendar Integration Strategy (Phase 2)](docs/wiki/Calendar-Integration-Strategy.md)** — Dual Room Availability & Public "What's On" design
+- **[ADR-0001: Calendar Integration Strategy](docs/adr/0001-calendar-integration-strategy.md)** — Architectural decision record & option evaluation
+- **[Session Handoff](docs/HANDOFF.md)** — Project status, milestones, and recommended next steps
+- **[Domain Glossary](GLOSSARY.md)** — Canonical terminology for King Edward Hall
+
 ---
 
 ## 📂 Project Structure
@@ -116,9 +134,22 @@ king-edward-hall-website/
 ├── .scratch/website-redesign/     # Tracer-bullet tickets & spec
 │   ├── spec.md                    # Formal redesign specification
 │   └── issues/                    # KEH-001 through KEH-007 tickets
-├── docs/                          # Architecture & agent docs
-│   ├── wiki/                      # Complete system documentation
-│   └── agents/                    # Domain, issue-tracker, triage standards
+├── docs/                          # Architecture, wiki, ADRs & agent docs
+│   ├── adr/                       # Architecture Decision Records
+│   │   └── 0001-calendar-integration-strategy.md
+│   ├── agents/                    # Domain, issue-tracker, triage standards
+│   ├── wiki/                      # Complete system documentation wiki
+│   │   ├── Home.md
+│   │   ├── Architecture-and-Design.md
+│   │   ├── Pricing-and-Booking-Domain.md
+│   │   ├── Community-Events-Hub.md
+│   │   ├── Charity-and-Heritage.md
+│   │   ├── Deployment-and-Operations.md
+│   │   ├── UAT-Test-Plan.md
+│   │   └── Calendar-Integration-Strategy.md
+│   └── HANDOFF.md                 # Project summary & next steps
+├── public/
+│   └── images/                    # Local fallback & cinema illustration assets
 ├── src/
 │   ├── components/                # React UI components
 │   │   ├── Header.tsx             # 3-pillar navigation & mobile drawer
